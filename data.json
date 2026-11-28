@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 13:53",
+ "generated_at": "2026-11-28 17:28",
  "generated_date": "2026-11-28",
  "sources": [
   {
@@ -42,7 +42,7 @@
    "name": "山香教育",
    "ok": true,
    "pages_ok": 1,
-   "found": 30
+   "found": 0
   },
   {
    "name": "贵州华图",
@@ -87,8 +87,8 @@
    "found": 39
   }
  ],
- "total_candidates": 279,
- "excluded": 224,
+ "total_candidates": 249,
+ "excluded": 195,
  "jobs": [
   {
    "id": "d79ea75e7394",
@@ -594,15 +594,6 @@
    "region_detail": "",
    "published": "2026-11-01",
    "first_seen": "2026-11-25"
-  },
-  {
-   "title": "安顺西秀区东屯学校招聘临聘教师公告2026-10-1416:13[考试公告]",
-   "url": "https://m.gz.huatu.com/2026/1014/2037455.html",
-   "source": "贵州华图",
-   "region": "贵州其他",
-   "region_detail": "",
-   "published": "2026-10-01",
-   "first_seen": "2026-10-14"
   },
   {
    "title": "2026年贵阳市乌当区东风幼儿园招聘教师公告2026-10-0714:36[考试公告]",
