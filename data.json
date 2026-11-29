@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 08:08",
+ "generated_at": "2026-11-29 14:02",
  "generated_date": "2026-11-29",
  "sources": [
   {
@@ -88,8 +88,27 @@
   }
  ],
  "total_candidates": 249,
- "excluded": 195,
+ "excluded": 197,
  "jobs": [
+  {
+   "id": "308c83c05ad2",
+   "title": "云南华清中学2026年招聘公告(10人)",
+   "url": "http://yn.huatu.com/2026/1129/2015811.html",
+   "origin_url": "https://mp.weixin.qq.com/s/nLLbHY5PUcZHUhm6HGFVOg",
+   "source": "华图教育",
+   "region": "云南其他",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "yes",
+   "age": "",
+   "headcount": 10,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
   {
    "id": "d79ea75e7394",
    "title": "云南省云天化中学2026年最新招聘教师公告(若干人)2026-11-2515:24[招聘公告]",
@@ -586,15 +605,6 @@
   }
  ],
  "process": [
-  {
-   "title": "贵阳市乌当区幼儿园招聘临聘教师数名公告2026-11-2517:01[考试公告]",
-   "url": "https://m.gz.huatu.com/2026/1125/2040341.html",
-   "source": "贵州华图",
-   "region": "贵州其他",
-   "region_detail": "",
-   "published": "2026-11-01",
-   "first_seen": "2026-11-25"
-  },
   {
    "title": "2026年贵阳市乌当区东风幼儿园招聘教师公告2026-10-0714:36[考试公告]",
    "url": "https://m.gz.huatu.com/2026/1007/2036965.html",
