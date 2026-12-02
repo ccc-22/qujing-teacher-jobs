@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 06:24",
+ "generated_at": "2026-12-02 22:17",
  "generated_date": "2026-12-02",
  "sources": [
   {
@@ -30,7 +30,7 @@
    "name": "华图教育",
    "ok": true,
    "pages_ok": 1,
-   "found": 66
+   "found": 65
   },
   {
    "name": "山香教育",
@@ -76,9 +76,9 @@
   },
   {
    "name": "云南中公教育",
-   "ok": false,
-   "pages_ok": 0,
-   "found": 0
+   "ok": true,
+   "pages_ok": 1,
+   "found": 24
   },
   {
    "name": "华图教师云南",
@@ -87,8 +87,8 @@
    "found": 40
   }
  ],
- "total_candidates": 252,
- "excluded": 200,
+ "total_candidates": 276,
+ "excluded": 221,
  "jobs": [
   {
    "id": "5d09227c7340",
@@ -243,6 +243,82 @@
    "is_new": false
   },
   {
+   "id": "2c4bf007078b",
+   "title": "2026昭通仁德中学教师招聘公告(14人)",
+   "url": "https://m.yn.offcn.com/html/2026/11/275232.html",
+   "origin_url": "https://mp.weixin.qq.com/s/xyMXyc3T0ZTjmyS1ZuHmlw",
+   "source": "云南中公教育",
+   "region": "昭通",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "check",
+   "age": "",
+   "headcount": 14,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
+   "id": "ad3f66753ad2",
+   "title": "2026云南昆明华航技工学校蒙自校区招聘班主任及专业课教师1人公告",
+   "url": "https://m.yn.offcn.com/html/2026/11/275224.html",
+   "origin_url": "https://www.hhzrc.cn/Article/Index/Index/show/id/17969",
+   "source": "云南中公教育",
+   "region": "昆明",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": false,
+   "subject_class": "teacher_unknown",
+   "bianzhi": "check",
+   "age": "",
+   "headcount": 1,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
+   "id": "93c9a03a0dd2",
+   "title": "2026云南昆明建华学校教师招聘公告",
+   "url": "https://m.yn.offcn.com/html/2026/11/275196.html",
+   "origin_url": "https://abtu.jysd.com/campus/view/id/1151709",
+   "source": "云南中公教育",
+   "region": "昆明",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "yes",
+   "age": "",
+   "headcount": null,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
+   "id": "7de249bcb67c",
+   "title": "2026年昆明市西山区海青外国语实验学校高中部教师招聘公告（3人）",
+   "url": "https://m.yn.offcn.com/html/2026/11/274980.html",
+   "origin_url": "https://mp.weixin.qq.com/s/0ut_huv1IANEcxgfntgo_g",
+   "source": "云南中公教育",
+   "region": "昆明",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "yes",
+   "age": "",
+   "headcount": 3,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
    "id": "395c5e933d8d",
    "title": "2026年云南昆明市西山区海青外国语实验学校高中部教师招聘公告（34名）2026-11-0313:33:20147人",
    "url": "https://m.huatu.com/jiaoshi/2026/1103/2876719.html",
@@ -347,15 +423,6 @@
    "region_detail": "",
    "published": "2026-11-01",
    "first_seen": "2026-11-25"
-  },
-  {
-   "title": "贵州警察学院2026年高层次人才引进(第二批)公告2026-11-0317:25[考试公告]",
-   "url": "https://m.gz.huatu.com/2026/1103/2038897.html",
-   "source": "贵州华图",
-   "region": "贵州其他",
-   "region_detail": "",
-   "published": "2026-11-01",
-   "first_seen": "2026-11-04"
   },
   {
    "title": "2025年云南省特岗教师招聘考试（笔试）部分科目使用专用答题卡通告",
