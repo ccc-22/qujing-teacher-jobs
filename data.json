@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 06:40",
+ "generated_at": "2026-12-24 11:57",
  "generated_date": "2026-12-24",
  "sources": [
   {
@@ -88,7 +88,7 @@
   }
  ],
  "total_candidates": 82,
- "excluded": 76,
+ "excluded": 77,
  "jobs": [
   {
    "id": "d0b3c681d99f",
@@ -199,25 +199,6 @@
    "bianzhi": "check",
    "age": "",
    "headcount": 1,
-   "deadline": null,
-   "published": "2026-11-01",
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "id": "93c9a03a0dd2",
-   "title": "2026云南昆明建华学校教师招聘公告",
-   "url": "https://m.yn.offcn.com/html/2026/11/275196.html",
-   "origin_url": "https://abtu.jysd.com/campus/view/id/1151709",
-   "source": "云南中公教育",
-   "region": "昆明",
-   "region_detail": "",
-   "jtype": "教师招聘",
-   "english": true,
-   "subject_class": "english_maybe",
-   "bianzhi": "yes",
-   "age": "",
-   "headcount": null,
    "deadline": null,
    "published": "2026-11-01",
    "first_seen": "2026-12-02",
@@ -392,6 +373,25 @@
    "deadline": null,
    "published": "2026-11-01",
    "first_seen": "2026-11-30",
+   "is_new": false
+  },
+  {
+   "id": "93c9a03a0dd2",
+   "title": "2026云南昆明建华学校教师招聘公告",
+   "url": "https://m.yn.offcn.com/html/2026/11/275196.html",
+   "origin_url": "https://abtu.jysd.com/campus/view/id/1151709",
+   "source": "云南中公教育",
+   "region": "昆明",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "yes",
+   "age": "",
+   "headcount": null,
+   "deadline": null,
+   "published": "2026-11-01",
+   "first_seen": "2026-12-02",
    "is_new": false
   },
   {
