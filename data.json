@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23 16:05",
- "generated_date": "2026-12-23",
+ "generated_at": "2026-12-24 06:40",
+ "generated_date": "2026-12-24",
  "sources": [
   {
    "name": "曲靖市人社局",
@@ -107,7 +107,7 @@
    "deadline": null,
    "published": "2026-12-01",
    "first_seen": "2026-12-23",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "21e660a28dd2",
