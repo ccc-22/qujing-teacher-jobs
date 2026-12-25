@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24 15:54",
- "generated_date": "2026-12-24",
+ "generated_at": "2026-12-25 06:43",
+ "generated_date": "2026-12-25",
  "sources": [
   {
    "name": "曲靖市人社局",
@@ -88,7 +88,7 @@
   }
  ],
  "total_candidates": 58,
- "excluded": 57,
+ "excluded": 56,
  "jobs": [
   {
    "id": "d8c428881541",
@@ -414,5 +414,15 @@
    "is_new": false
   }
  ],
- "process": []
+ "process": [
+  {
+   "title": "2027年云南能源职业技术学院春季学期银龄教师招募公告（69名）2026-12-2510:45:58193人",
+   "url": "https://m.huatu.com/jiaoshi/2026/1225/2882079.html",
+   "source": "华图教师云南",
+   "region": "曲靖",
+   "region_detail": "",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-25"
+  }
+ ]
 }
