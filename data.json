@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25 16:02",
- "generated_date": "2026-12-25",
+ "generated_at": "2026-12-26 06:27",
+ "generated_date": "2026-12-26",
  "sources": [
   {
    "name": "曲靖市人社局",
@@ -107,7 +107,7 @@
    "deadline": "2027-02-01",
    "published": "2026-12-01",
    "first_seen": "2026-12-25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "81623e19a6ed",
@@ -126,7 +126,7 @@
    "deadline": null,
    "published": "2026-12-01",
    "first_seen": "2026-12-25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "65a47ab86c4f",
@@ -145,7 +145,7 @@
    "deadline": null,
    "published": "2026-12-01",
    "first_seen": "2026-12-25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d0b3c681d99f",
@@ -479,7 +479,7 @@
    "region": "曲靖",
    "region_detail": "",
    "published": "2026-12-01",
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-26"
   },
   {
    "title": "2027年云南能源职业技术学院春季学期银龄教师招募公告（69名）2026-12-2510:45:58193人",
@@ -488,7 +488,7 @@
    "region": "曲靖",
    "region_detail": "",
    "published": "2026-12-01",
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-26"
   }
  ]
 }
