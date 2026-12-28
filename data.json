@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27 15:39",
- "generated_date": "2026-12-27",
+ "generated_at": "2026-12-28 07:15",
+ "generated_date": "2026-12-28",
  "sources": [
   {
    "name": "曲靖市人社局",
@@ -88,8 +88,27 @@
   }
  ],
  "total_candidates": 82,
- "excluded": 74,
+ "excluded": 72,
  "jobs": [
+  {
+   "id": "e660817b708f",
+   "title": "2027年云南德宏职业学院招募职业教育银龄教师的公告（28名）2026-12-2813:51:5796人",
+   "url": "https://m.huatu.com/jiaoshi/2026/1228/2882276.html",
+   "origin_url": "",
+   "source": "华图教师云南",
+   "region": "云南其他",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": false,
+   "subject_class": "teacher_unknown",
+   "bianzhi": "check",
+   "age": "",
+   "headcount": 5796,
+   "deadline": "2027-01-20",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-28",
+   "is_new": true
+  },
   {
    "id": "edde4a08bca3",
    "title": "2027云南林业职业技术学院招募春季学期职业教育银龄教师的公告(39人)",
@@ -184,6 +203,25 @@
    "published": "2026-12-01",
    "first_seen": "2026-12-03",
    "is_new": false
+  },
+  {
+   "id": "f9d550630fad",
+   "title": "2026年云南昆明长鸿实验中学艺体教师招聘公告（10名）2026-12-2810:40:04171人",
+   "url": "https://m.huatu.com/jiaoshi/2026/1228/2882216.html",
+   "origin_url": "",
+   "source": "华图教师云南",
+   "region": "昆明",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": true,
+   "subject_class": "english_maybe",
+   "bianzhi": "yes",
+   "age": "≤55周岁",
+   "headcount": 4171,
+   "deadline": null,
+   "published": "2026-12-01",
+   "first_seen": "2026-12-28",
+   "is_new": true
   },
   {
    "id": "d8c428881541",
@@ -479,7 +517,7 @@
    "region": "曲靖",
    "region_detail": "",
    "published": "2026-12-01",
-   "first_seen": "2026-12-27"
+   "first_seen": "2026-12-28"
   },
   {
    "title": "2027年云南能源职业技术学院春季学期银龄教师招募公告（69名）2026-12-2510:45:58193人",
@@ -488,7 +526,7 @@
    "region": "曲靖",
    "region_detail": "",
    "published": "2026-12-01",
-   "first_seen": "2026-12-27"
+   "first_seen": "2026-12-28"
   }
  ]
 }
