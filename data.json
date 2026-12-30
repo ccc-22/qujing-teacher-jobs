@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 12:15",
+ "generated_at": "2026-12-30 18:24",
  "generated_date": "2026-12-30",
  "sources": [
   {
@@ -88,7 +88,7 @@
   }
  ],
  "total_candidates": 82,
- "excluded": 69,
+ "excluded": 68,
  "jobs": [
   {
    "id": "e660817b708f",
@@ -127,6 +127,25 @@
    "published": "2026-12-01",
    "first_seen": "2026-12-25",
    "is_new": false
+  },
+  {
+   "id": "bedc850c166e",
+   "title": "云南轻纺职业学院2027年春季学期银龄教师招募公告（15人）",
+   "url": "https://m.yn.offcn.com/html/2026/12/275673.html",
+   "origin_url": "https://www.ynqfzyxy.cn/view/qfzyxypc/7/484/view/10924.html",
+   "source": "云南中公教育",
+   "region": "云南其他",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": false,
+   "subject_class": "teacher_unknown",
+   "bianzhi": "check",
+   "age": "",
+   "headcount": 15,
+   "deadline": null,
+   "published": "2026-12-01",
+   "first_seen": "2026-12-30",
+   "is_new": true
   },
   {
    "id": "8d3bff9cedcc",
