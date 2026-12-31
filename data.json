@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 12:46",
+ "generated_at": "2026-12-31 16:46",
  "generated_date": "2026-12-31",
  "sources": [
   {
@@ -88,7 +88,7 @@
   }
  ],
  "total_candidates": 82,
- "excluded": 67,
+ "excluded": 64,
  "jobs": [
   {
    "id": "e660817b708f",
@@ -129,6 +129,25 @@
    "is_new": false
   },
   {
+   "id": "e62665898547",
+   "title": "2027云南水利水电职业学院招募银龄教师公告(19人)",
+   "url": "https://m.yn.offcn.com/html/2026/12/275680.html",
+   "origin_url": "http://www.ynwater.edu.cn/info/1040/121164.htm",
+   "source": "云南中公教育",
+   "region": "云南其他",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": false,
+   "subject_class": "teacher_unknown",
+   "bianzhi": "check",
+   "age": "≤65周岁",
+   "headcount": 19,
+   "deadline": "2027-03-01",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
    "id": "a0a55c88bab7",
    "title": "2027年云南水利水电职业学院招募银龄教师公告2026-12-3116:33:0084人",
    "url": "https://m.huatu.com/jiaoshi/2026/1231/2882668.html",
@@ -143,6 +162,25 @@
    "age": "≤65周岁",
    "headcount": 84,
    "deadline": "2027-03-01",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "id": "b743240fe53d",
+   "title": "2027云南农业职业技术学院关于招募2027年春季职业教育银龄教师的公告（6人）",
+   "url": "https://m.yn.offcn.com/html/2026/12/275682.html",
+   "origin_url": "https://www.ynavc.com/main/news/show/23018",
+   "source": "云南中公教育",
+   "region": "云南其他",
+   "region_detail": "",
+   "jtype": "教师招聘",
+   "english": false,
+   "subject_class": "teacher_unknown",
+   "bianzhi": "check",
+   "age": "",
+   "headcount": 6,
+   "deadline": null,
    "published": "2026-12-01",
    "first_seen": "2026-12-31",
    "is_new": true
@@ -605,6 +643,15 @@
   }
  ],
  "process": [
+  {
+   "title": "2027云南交通职业技术大学（安宁校区）2027年春季学期银龄教师招募公告（6人）",
+   "url": "https://m.yn.offcn.com/html/2026/12/275683.html",
+   "source": "云南中公教育",
+   "region": "昆明",
+   "region_detail": "",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-31"
+  },
   {
    "title": "2027年云南能源职业技术学院春季学期银龄教师招募公告（69人）",
    "url": "https://m.yn.offcn.com/html/2026/12/275638.html",
